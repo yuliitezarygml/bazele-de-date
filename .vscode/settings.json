@@ -27,5 +27,6 @@
   "code-runner.ignoreSelection": false,
   "files.associations": {
     "*.sql": "sql"
-  }
+  },
+  "python.terminal.useEnvFile": true
 }
