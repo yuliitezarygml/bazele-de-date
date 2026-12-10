@@ -1,0 +1,31 @@
+{
+  "sqltools.connections": [
+    {
+      "name": "Companie - Lab 5 (SQLite)",
+      "dialect": "SQLite",
+      "database": "/Users/iulian/Documents/project/unic/baza de date sql/lab 5/companie.db"
+    },
+    {
+      "name": "Companie & Agenti - Lab 4 (SQLite)",
+      "dialect": "SQLite",
+      "database": "/Users/iulian/Documents/project/unic/baza de date sql/lab 4/lab4.db"
+    },
+    {
+      "name": "Algebra Relationala - Lab 3 (SQLite)",
+      "dialect": "SQLite",
+      "database": "/Users/iulian/Documents/project/unic/baza de date sql/lab 3/lab3.db"
+    }
+  ],
+  "sqltools.autoConnectTo": "Companie - Lab 5 (SQLite)",
+  "sqltools.useNodeRuntime": false,
+  "code-runner.executorMap": {
+    "sql": "zsh \"$workspaceRoot/.vscode/run_sql.sh\" $dir $fullFileName"
+  },
+  "code-runner.saveFileBeforeRun": true,
+  "code-runner.runInTerminal": false,
+  "code-runner.clearPreviousOutput": true,
+  "code-runner.ignoreSelection": false,
+  "files.associations": {
+    "*.sql": "sql"
+  }
+}

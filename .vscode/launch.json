@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run SQL (selecție)",
+      "type": "node",
+      "request": "launch",
+      "runtimeExecutable": "/Users/iulian/.nvm/versions/node/v26.14.0/bin/node",
+      "program": "${workspaceFolder}/.vscode/run_sql_selection.js",
+      "args": ["${file}", "${selectedText}"],
+      "console": "internalConsole",
+      "internalConsoleOptions": "openOnSessionStart",
+      "skipFiles": ["<node_internals>/**"]
+    }
+  ]
+}
